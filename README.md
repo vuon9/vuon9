@@ -4,7 +4,7 @@
 
 #### 👷 What I'm currently working on
 
-- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (5 days ago)
+- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (6 days ago)
 - [vuon9/skills](https://github.com/vuon9/skills) - Skills for agent (1 week ago)
 - [vuon9/cc-mods](https://github.com/vuon9/cc-mods) - Mods for Claude Code: live panes and hooks for the CLI and desktop app (2 weeks ago)
 - [vuon9/dsh-plugins](https://github.com/vuon9/dsh-plugins) - Plugins for DeepSeek Harness, one package per directory under packages. (2 weeks ago)
@@ -12,11 +12,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.19](https://github.com/vuon9/kho/releases/tag/v0.1.19), 6 days ago) - One place for every package manager on your machine, with security checks
-- [imputnet/helium](https://github.com/imputnet/helium) ([0.22.5](https://github.com/imputnet/helium/releases/tag/0.22.5), 6 days ago) - Private, fast, and honest web browser
+- [imputnet/helium](https://github.com/imputnet/helium) ([0.22.6](https://github.com/imputnet/helium/releases/tag/0.22.6), today) - Private, fast, and honest web browser
+- [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.19](https://github.com/vuon9/kho/releases/tag/v0.1.19), 1 week ago) - One place for every package manager on your machine, with security checks
 - [vuon9/dsh-plugins](https://github.com/vuon9/dsh-plugins) ([skills-pane@1.0.1](https://github.com/vuon9/dsh-plugins/releases/tag/skills-pane%401.0.1), 2 weeks ago) - Plugins for DeepSeek Harness, one package per directory under packages.
-- [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.25.0](https://github.com/modem-dev/hunk/releases/tag/v0.25.0), 2 weeks ago) - Review-first terminal diff viewer for agentic coders
-- [vuon9/youtube-listen-mode](https://github.com/vuon9/youtube-listen-mode) ([v1.13.0](https://github.com/vuon9/youtube-listen-mode/releases/tag/v1.13.0), 1 month ago) - Chrome extension that turns any YouTube video into audio‑only mode
+- [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.25.0](https://github.com/modem-dev/hunk/releases/tag/v0.25.0), 3 weeks ago) - Review-first terminal diff viewer for agentic coders
+- [vuon9/youtube-listen-mode](https://github.com/vuon9/youtube-listen-mode) ([v1.13.0](https://github.com/vuon9/youtube-listen-mode/releases/tag/v1.13.0), 2 months ago) - Chrome extension that turns any YouTube video into audio‑only mode
 
 #### ⭐ Recent Stars
 
