@@ -12,17 +12,17 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [imputnet/helium](https://github.com/imputnet/helium) ([0.22.6](https://github.com/imputnet/helium/releases/tag/0.22.6), 2 days ago) - Private, fast, and honest web browser
+- [imputnet/helium](https://github.com/imputnet/helium) ([0.22.7](https://github.com/imputnet/helium/releases/tag/0.22.7), 1 day ago) - Private, fast, and honest web browser
 - [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.19](https://github.com/vuon9/kho/releases/tag/v0.1.19), 1 week ago) - One place for every package manager on your machine, with security checks
-- [vuon9/dsh-plugins](https://github.com/vuon9/dsh-plugins) ([skills-pane@1.0.1](https://github.com/vuon9/dsh-plugins/releases/tag/skills-pane%401.0.1), 2 weeks ago) - Plugins for DeepSeek Harness, one package per directory under packages.
+- [vuon9/dsh-plugins](https://github.com/vuon9/dsh-plugins) ([skills-pane@1.0.1](https://github.com/vuon9/dsh-plugins/releases/tag/skills-pane%401.0.1), 3 weeks ago) - Plugins for DeepSeek Harness, one package per directory under packages.
 - [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.25.0](https://github.com/modem-dev/hunk/releases/tag/v0.25.0), 3 weeks ago) - Review-first terminal diff viewer for agentic coders
 - [vuon9/youtube-listen-mode](https://github.com/vuon9/youtube-listen-mode) ([v1.13.0](https://github.com/vuon9/youtube-listen-mode/releases/tag/v1.13.0), 2 months ago) - Chrome extension that turns any YouTube video into audio‑only mode
 
 #### ⭐ Recent Stars
 
-- [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) -  (1 day ago)
+- [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) -  (2 days ago)
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman) - A macOS tiling window manager with stable logical windows (1 week ago)
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (2 weeks ago)
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (3 weeks ago)
 - [gitranks/gitranks-ui](https://github.com/gitranks/gitranks-ui) - GitHub rankings, analytics and README badges for developers, repositories and organizations. (3 weeks ago)
 - [unicode-org/cldr](https://github.com/unicode-org/cldr) - The home of the Unicode Common Locale Data Repository (3 weeks ago)
 
