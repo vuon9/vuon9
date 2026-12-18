@@ -4,17 +4,17 @@
 
 #### 👷 What I'm currently working on
 
-- [vuon9/skills](https://github.com/vuon9/skills) - Skills for agent (1 day ago)
-- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (1 day ago)
+- [vuon9/skills](https://github.com/vuon9/skills) - Skills for agent (2 days ago)
+- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (2 days ago)
 - [vuon9/cc-mods](https://github.com/vuon9/cc-mods) - Mods for Claude Code: live panes and hooks for the CLI and desktop app (1 month ago)
 - [vuon9/dsh-plugins](https://github.com/vuon9/dsh-plugins) - Plugins for DeepSeek Harness, one package per directory under packages. (1 month ago)
 - [vuon9/tap](https://github.com/vuon9/tap) - Homebrew tap for vuon9 softwares (1 month ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [imputnet/helium](https://github.com/imputnet/helium) ([0.23.3](https://github.com/imputnet/helium/releases/tag/0.23.3), 1 day ago) - Private, fast, and honest web browser
-- [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.20](https://github.com/vuon9/kho/releases/tag/v0.1.20), 1 day ago) - One place for every package manager on your machine, with security checks
-- [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.26.0](https://github.com/modem-dev/hunk/releases/tag/v0.26.0), 3 days ago) - Review-first terminal diff viewer for agentic coders
+- [imputnet/helium](https://github.com/imputnet/helium) ([0.23.3](https://github.com/imputnet/helium/releases/tag/0.23.3), 2 days ago) - Private, fast, and honest web browser
+- [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.20](https://github.com/vuon9/kho/releases/tag/v0.1.20), 2 days ago) - One place for every package manager on your machine, with security checks
+- [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.26.0](https://github.com/modem-dev/hunk/releases/tag/v0.26.0), 4 days ago) - Review-first terminal diff viewer for agentic coders
 - [vuon9/dsh-plugins](https://github.com/vuon9/dsh-plugins) ([skills-pane@1.0.1](https://github.com/vuon9/dsh-plugins/releases/tag/skills-pane%401.0.1), 1 month ago) - Plugins for DeepSeek Harness, one package per directory under packages.
 - [vuon9/youtube-listen-mode](https://github.com/vuon9/youtube-listen-mode) ([v1.13.0](https://github.com/vuon9/youtube-listen-mode/releases/tag/v1.13.0), 2 months ago) - Chrome extension that turns any YouTube video into audio‑only mode
 
