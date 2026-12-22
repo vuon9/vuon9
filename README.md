@@ -2,11 +2,18 @@
 
 ---
 
+<a href="https://vuon9.github.io/streak-city/?user=vuon9#da-nang">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/flat-night.svg">
+    <img alt="My year of commits as the city of Da Nang" src="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/flat-day.svg" width="100%">
+  </picture>
+</a>
+
 #### 👷 What I'm currently working on
 
-- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (today)
 - [vuon9/streak-city](https://github.com/vuon9/streak-city) - Turn a year of GitHub commits into a famous city: one tower or park for every day (today)
 - [vuon9/vuon9.github.io](https://github.com/vuon9/vuon9.github.io) - Public support pages for my released apps (today)
+- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (today)
 - [vuon9/skills](https://github.com/vuon9/skills) - Skills for agent (6 days ago)
 - [vuon9/cc-mods](https://github.com/vuon9/cc-mods) - Mods for Claude Code: live panes and hooks for the CLI and desktop app (1 month ago)
 
