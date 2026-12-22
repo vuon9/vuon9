@@ -13,4 +13,4 @@ jobs:
     steps:
       - uses: vuon9/streak-city@main
         with:
-          city: da-nang
+          city: ban-me-thuot
