@@ -2,7 +2,7 @@
 
 ---
 
-<a href="https://vuon9.github.io/streak-city/?user=vuon9#ban-me-thuot">
+<a href="https://vuon9.github.io/streak-city/?user=vuon9#da-nang">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/flat-night.svg">
     <img alt="My year of commits as the city of Da Nang" src="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/flat-day.svg" width="100%">
