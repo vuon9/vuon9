@@ -1,0 +1,16 @@
+name: Streak City
+on:
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/streak-city.yml]
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vuon9/streak-city@main
+        with:
+          city: da-nang
