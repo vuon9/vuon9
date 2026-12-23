@@ -8,6 +8,7 @@
     <img alt="My year of commits as the city of Ban Me Thuot" src="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/skyline-day.webp" width="100%">
   </picture>
 </a>
+<p align="center"><a href="https://vuon9.github.io/streak-city/?user=vuon9#ban-me-thuot">Walk around my Ban Me Thuot</a> · <a href="https://vuon9.github.io/streak-city/">Build your own city</a></p>
 
 #### 👷 What I'm currently working on
 
