@@ -14,3 +14,4 @@ jobs:
       - uses: vuon9/streak-city@main
         with:
           city: ban-me-thuot
+          choices: zoom-closer motion-live
