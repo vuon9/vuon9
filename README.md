@@ -4,22 +4,22 @@
 
 <a href="https://vuon9.github.io/streak-city/?user=vuon9#ban-me-thuot">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/flat-night.svg">
-    <img alt="My year of commits as the city of Ban Me Thuot" src="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/flat-day.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/skyline-night.webp">
+    <img alt="My year of commits as the city of Ban Me Thuot" src="https://raw.githubusercontent.com/vuon9/vuon9/streak-city/skyline-day.webp" width="100%">
   </picture>
 </a>
 
 #### 👷 What I'm currently working on
 
-- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (today)
 - [vuon9/vuon9.github.io](https://github.com/vuon9/vuon9.github.io) - Public support pages for my released apps (today)
+- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (today)
 - [vuon9/streak-city](https://github.com/vuon9/streak-city) - Turn a year of GitHub commits into a famous city: one tower or park for every day (today)
 - [vuon9/skills](https://github.com/vuon9/skills) - Skills for agent (1 week ago)
 - [vuon9/cc-mods](https://github.com/vuon9/cc-mods) - Mods for Claude Code: live panes and hooks for the CLI and desktop app (1 month ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [vuon9/streak-city](https://github.com/vuon9/streak-city) ([v1.0.0](https://github.com/vuon9/streak-city/releases/tag/v1.0.0), 1 day ago) - Turn a year of GitHub commits into a famous city: one tower or park for every day
+- [vuon9/streak-city](https://github.com/vuon9/streak-city) ([v1.1.0](https://github.com/vuon9/streak-city/releases/tag/v1.1.0), today) - Turn a year of GitHub commits into a famous city: one tower or park for every day
 - [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.21](https://github.com/vuon9/kho/releases/tag/v0.1.21), 1 day ago) - One place for every package manager on your machine, with security checks
 - [imputnet/helium](https://github.com/imputnet/helium) ([0.23.4](https://github.com/imputnet/helium/releases/tag/0.23.4), 5 days ago) - Private, fast, and honest web browser
 - [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.26.0](https://github.com/modem-dev/hunk/releases/tag/v0.26.0), 1 week ago) - Review-first terminal diff viewer for agentic coders
