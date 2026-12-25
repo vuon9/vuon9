@@ -12,23 +12,23 @@
 
 #### 👷 What I'm currently working on
 
-- [vuon9/streak-city](https://github.com/vuon9/streak-city) - Turn a year of GitHub commits into a famous city: one tower or park for every day (today)
-- [vuon9/vuon9.github.io](https://github.com/vuon9/vuon9.github.io) - Public support pages for my released apps (today)
-- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (1 day ago)
+- [vuon9/streak-city](https://github.com/vuon9/streak-city) - Turn a year of GitHub commits into a famous city: one tower or park for every day (1 day ago)
+- [vuon9/vuon9.github.io](https://github.com/vuon9/vuon9.github.io) - Public support pages for my released apps (1 day ago)
+- [vuon9/kho](https://github.com/vuon9/kho) - One place for every package manager on your machine, with security checks (2 days ago)
 - [vuon9/skills](https://github.com/vuon9/skills) - Skills for agent (1 week ago)
 - [vuon9/cc-mods](https://github.com/vuon9/cc-mods) - Mods for Claude Code: live panes and hooks for the CLI and desktop app (1 month ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [vuon9/streak-city](https://github.com/vuon9/streak-city) ([v1.2.0](https://github.com/vuon9/streak-city/releases/tag/v1.2.0), today) - Turn a year of GitHub commits into a famous city: one tower or park for every day
-- [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.27.0-beta.0](https://github.com/modem-dev/hunk/releases/tag/v0.27.0-beta.0), 1 day ago) - Review-first terminal diff viewer for agentic coders
-- [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.21](https://github.com/vuon9/kho/releases/tag/v0.1.21), 2 days ago) - One place for every package manager on your machine, with security checks
-- [imputnet/helium](https://github.com/imputnet/helium) ([0.23.4](https://github.com/imputnet/helium/releases/tag/0.23.4), 6 days ago) - Private, fast, and honest web browser
+- [vuon9/streak-city](https://github.com/vuon9/streak-city) ([v1.2.0](https://github.com/vuon9/streak-city/releases/tag/v1.2.0), 1 day ago) - Turn a year of GitHub commits into a famous city: one tower or park for every day
+- [modem-dev/hunk](https://github.com/modem-dev/hunk) ([v0.27.0-beta.0](https://github.com/modem-dev/hunk/releases/tag/v0.27.0-beta.0), 2 days ago) - Review-first terminal diff viewer for agentic coders
+- [vuon9/kho](https://github.com/vuon9/kho) ([v0.1.21](https://github.com/vuon9/kho/releases/tag/v0.1.21), 3 days ago) - One place for every package manager on your machine, with security checks
+- [imputnet/helium](https://github.com/imputnet/helium) ([0.23.4](https://github.com/imputnet/helium/releases/tag/0.23.4), 1 week ago) - Private, fast, and honest web browser
 - [vuon9/dsh-plugins](https://github.com/vuon9/dsh-plugins) ([skills-pane@1.0.1](https://github.com/vuon9/dsh-plugins/releases/tag/skills-pane%401.0.1), 1 month ago) - Plugins for DeepSeek Harness, one package per directory under packages.
 
 #### ⭐ Recent Stars
 
-- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (today)
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (1 day ago)
 - [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom) -  (3 weeks ago)
 - [anomalyco/spaceman](https://github.com/anomalyco/spaceman) - A macOS tiling window manager with stable logical windows (1 month ago)
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (1 month ago)
